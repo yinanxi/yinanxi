@@ -26,11 +26,11 @@ At [MAIR Lab, HUST](https://mair-lab-hust.github.io/), I work with [Prof. Zhiyua
 
 I’m drawn to intelligent systems that can reason, learn continually from experience, and interact with the physical world.
 
-- **Generative AI for Biology** — protein and DNA sequence generation, protein design, and drug discovery
-- **Autonomous Experimentation** — scientific agents, laboratory robotics, and automated wet labs
-- **Surgical AI & Medical Robotics** — dexterous manipulation, tactile perception, and embodied intelligence at macro and micro scales
-- **Brain–Computer Interfaces** — neural decoding, bidirectional interfaces, and human–machine co-adaptation
-- **Adaptive Learning & Decision-Making** — active learning, continual learning, and reinforcement learning under uncertainty
+- 🧬 **Generative AI for Biology** — protein and DNA sequence generation, protein design, and drug discovery
+- 🧪 **Autonomous Experimentation** — scientific agents, laboratory robotics, and automated wet labs
+- 🤖 **Surgical AI & Medical Robotics** — dexterous manipulation, tactile perception, and embodied intelligence at macro and micro scales
+- 🧠 **Brain–Computer Interfaces** — neural decoding, bidirectional interfaces, and human–machine co-adaptation
+- 🔄 **Adaptive Learning & Decision-Making** — active learning, continual learning, and reinforcement learning under uncertainty
 
 [Explore my interactive research map 🌌](https://yinanxi.github.io/#research-interests)
 
